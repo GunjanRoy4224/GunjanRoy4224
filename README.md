@@ -1,24 +1,112 @@
-# Gunjan Kumar
 
-B.Tech student in Environmental Science and Engineering at **IIT Bombay** (Class of 2028), building machine learning systems in computer vision, speech and language. Looking for a remote AI/ML internship.
+<!-- GitHub Profile README -->
 
-[LinkedIn](https://www.linkedin.com/in/gunjan-kumar-807578378/) | [Homepage](https://homepages.iitb.ac.in/~gunjan.kumar)
+<div align="center">
 
-## Featured projects
+# GUNJAN KUMAR
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Offline Meeting Intelligence Assistant](https://github.com/GunjanRoy4224/Offline-Meeting-Intelligence-Assistant) | Offline speech-to-text and validated action-item extraction with a local LLM | Faster-Whisper, Qwen2.5 (Ollama), FastAPI, Celery, Redis, Pydantic |
-| [Vision-Based Vehicle Motion Analysis](https://github.com/GunjanRoy4224/Vision-Based-Vehicle-Motion-Analysis) | Four-state vehicle motion classification from dashcam video (94.3% accuracy, 87.3% macro-F1 on test) | OpenCV optical flow, scikit-learn |
-| [Sickle Cell Detection](https://github.com/GunjanRoy4224/Sickle-Cell-Disease-Detection) | Swin Transformer vs ResNet50 with Grad-CAM explainability | PyTorch, timm, Optuna, Streamlit |
-| [Waste Detection (YOLOv8)](https://github.com/GunjanRoy4224/Waste-Classifier-YOLOv8) | 60-class waste detector with image and webcam app | YOLOv8, Streamlit |
-| [Equity Classification](https://github.com/GunjanRoy4224/equity-classification-ml) | Leakage-free XGBoost pipeline on company fundamentals (0.96 ROC-AUC on hold-out) | scikit-learn, XGBoost |
-| [Pulse](https://github.com/GunjanRoy4224/SOC-Chat-app) | End-to-end encrypted real-time chat with WebRTC voice calls | React, Supabase, Web Crypto API |
-| [North Bihar Climate Dashboard](https://github.com/GunjanRoy4224/north-bihar-climate-dashboard) | Satellite-based rainfall, vegetation and temperature dashboard | Google Earth Engine, Streamlit |
+### AI/ML Engineer | Software Engineer | Data Science & Analytics | Full-Stack Developer
 
-## Skills
+**B.Tech | Environmental Science & Engineering | IIT Bombay**
 
-- **Languages:** Python, C++, Dart, SQL, JavaScript, MATLAB
-- **ML and data:** PyTorch, scikit-learn, XGBoost, OpenCV, Optuna, Pandas, NumPy, Faster-Whisper
-- **Backend and apps:** FastAPI, Celery, Redis, React, Flutter, Streamlit, PostgreSQL, SQLite, Supabase
-- **Tools:** Git, Docker, Google Earth Engine
+<br/>
+
+<a href="https://www.linkedin.com/in/gunjan-kumar-807578378/">
+  <img src="https://skillicons.dev/icons?i=linkedin" height="35" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://homepages.iitb.ac.in/~gunjan.kumar">
+  <img height="35" width="35"
+       src="portfolio.svg"
+       alt="Portfolio"/>
+</a>
+&nbsp;
+<a href="https://instagram.com/gunjan.iitb"><img height="40" src="https://skillicons.dev/icons?i=instagram"/></a>
+
+
+</div>
+
+---
+
+## About Me
+
+I am an Environmental Science & Engineering undergraduate at **IIT Bombay**, interested in building intelligent software solutions through AI/ML, data science, and full-stack development.
+
+My interests include machine learning, deep learning, computer vision, climate Tech and Environmental & Sustainability Ai applications, particularly in solving real-world Problems.
+
+---
+
+## Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,sql,dart,js,matlab" alt="Programming Languages"/>
+</p>
+
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,flutter,html,css" alt="Frontend Technologies"/>
+</p>
+
+### Backend & Application Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,streamlit" alt="Backend and Application Frameworks"/>
+</p>
+
+### Databases & Backend Services
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,firebase,supabase" alt="Databases"/>
+</p>
+
+### AI, Machine Learning & Data Science
+
+**Frameworks & Libraries:** PyTorch, Scikit-learn, NumPy, Pandas, Optuna
+
+**Techniques:** Machine Learning, Model Optimization, Data Analysis, Predictive Modeling
+
+### Deep Learning & Computer Vision
+
+**Frameworks & Libraries:** PyTorch, OpenCV
+
+**Concepts:** CNNs, LSTMs, Image Processing, Computer Vision
+
+### NLP & Generative AI
+
+**Technologies:** NLP, RAG, Faster-Whisper
+
+### Geospatial & Scientific Computing
+
+**Tools:** Google Earth Engine, MATLAB
+
+### Developer Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,docker,vscode,arduino,androidstudio" alt="Developer Tools"/>
+</p>
+
+---
+
+## Certifications
+
+- **CV & NLP Bootcamp** — Computer Vision & Natural Language Processing
+
+---
+
+## Connect With Me · [gunjan.kumar@iitb.ac.in](mailto:gunjan.kumar@iitb.ac.in)
+
+
+---
+
+<div align="center">
+
+*Building intelligent solutions through technology and innovation.*
+
+</div>
+
+
+### 📫 Let's Connect
+
+I'm open to remote internship opportunities in AI/ML engineering, computer vision, and software engineering. I'm always interested in contributing to innovative projects and working with teams building impactful technology.
